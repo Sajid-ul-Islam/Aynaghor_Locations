@@ -1,23 +1,1139 @@
----
-title: leaflet
-header-include: |
-  <link href="index_files/htmltools-fill-0.5.8.1/fill.css" rel="stylesheet" />
-  <script src="index_files/htmlwidgets-1.6.4/htmlwidgets.js"></script>
-  <script src="index_files/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-  <link href="index_files/leaflet-1.3.1/leaflet.css" rel="stylesheet" />
-  <script src="index_files/leaflet-1.3.1/leaflet.js"></script>
-  <link href="index_files/leafletfix-1.0.0/leafletfix.css" rel="stylesheet" />
-  <script src="index_files/proj4-2.6.2/proj4.min.js"></script>
-  <script src="index_files/Proj4Leaflet-1.0.1/proj4leaflet.js"></script>
-  <link href="index_files/rstudio_leaflet-1.3.1/rstudio_leaflet.css" rel="stylesheet" />
-  <script src="index_files/leaflet-binding-2.2.2/leaflet.js"></script>
-head: |2+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aynaghor Locations | Secret Detention Sites in Bangladesh — Interactive Map</title>
+    <meta name="description" content="Interactive map documenting 21+ secret detention and torture facilities (Aynaghor) operated by DGFI, RAB, CTTC, DB, and ATU across Bangladesh. Explore locations, read survivor notes, and understand the geography of enforced disappearances.">
+    <meta name="keywords" content="Aynaghor, আয়নাঘর, Bangladesh, secret detention, enforced disappearance, DGFI, RAB, CTTC, DB, ATU, human rights, torture, interactive map">
+    <meta name="author" content="Aynaghor Locations Project">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://saajiidi.github.io/Aynaghor_Locations/">
 
-background-color: white
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aynaghor Locations — Secret Detention Sites in Bangladesh">
+    <meta property="og:description" content="Interactive map documenting 21+ secret detention and torture facilities across Bangladesh operated by security forces.">
+    <meta property="og:url" content="https://saajiidi.github.io/Aynaghor_Locations/">
+    <meta property="og:image" content="https://saajiidi.github.io/Aynaghor_Locations/og-image.png">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Aynaghor Locations">
 
----
-<div id="htmlwidget_container">
-<div class="leaflet html-widget html-fill-item" id="htmlwidget-cfe34698809a11518e18" style="width:100%;height:400px;"></div>
-</div>
-<script type="application/json" data-for="htmlwidget-cfe34698809a11518e18">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"calls":[{"method":"addTiles","args":["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",null,null,{"minZoom":0,"maxZoom":18,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"attribution":"&copy; <a href=\"https://openstreetmap.org/copyright/\">OpenStreetMap<\/a>,  <a href=\"https://opendatacommons.org/licenses/odbl/\">ODbL<\/a>"}]},{"method":"addCircleMarkers","args":[[23.79039289,23.7439916,23.74503413,24.85058673,23.80357817,23.8383699,23.85030944,23.8574921,23.77476298,23.78474774,22.27605147,22.37365086,23.4459828,23.6792566,24.76191896,21.41595057,21.42024537,24.38641597,24.39628257,24.36838074,23.19526456],[90.38864229000001,90.40338982999999,90.40419276999999,89.37274275999999,90.42188633000001,90.47995529000001,90.41117217,90.40355469000001,90.37751057,90.35731115,91.78422688000001,91.84740059000001,91.17287215,90.51756956,90.38522303000001,92.03728579,92.02720068000001,88.58140241,88.56395925,91.72563633999999,89.2243867],10,null,null,{"interactive":true,"className":"","stroke":false,"color":"red","weight":5,"opacity":0.5,"fill":true,"fillColor":"red","fillOpacity":0.8},null,null,["<b>Location:<\/b> DGFI HQ <br> <b>Note:<\/b> কুখ্যাত \"আয়নাঘর\"","<b>Location:<\/b> CTTC <br> <b>Note:<\/b> ৭ তলা সহ বিভিন্ন ফ্লোরে আয়নাঘর রয়েছে। কার্যালয়ের পাশে হওয়ার কারণে CTTC-এর নাম কম আসত, কিন্তু মূলত এরাই গুম ও ক্রসফায়ারের মাস্টারমাইন্ড।","<b>Location:<\/b> DB HQ <br> <b>Note:<\/b> \"হারুনের ভাতের হোটেল\" নামে পরিচিত।","<b>Location:<\/b> DB Bogura <br> <b>Note:<\/b> ","<b>Location:<\/b> ATU HQ <br> <b>Note:<\/b> মনিরুলের হাতে গড়া। এরা ১৫/১৬ বছরের কিশোরদের ধরে এনে গুম এবং নির্যাতন করে ১৬৪ ধারায় জবানবন্দি নিত। আশ্চর্যজনকভাবে, এদের নাম কোথাও আসেনি।","<b>Location:<\/b> ATU <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB HQ <br> <b>Note:<\/b> এখানকার বন্দিরা বিমান উঠানামার শব্দ শুনত।","<b>Location:<\/b> RAB 1 <br> <b>Note:<\/b> পাশেই বাইতুস সালাম মাদ্রাসা।","<b>Location:<\/b> RAB 2 <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 4 <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 7 HQ <br> <b>Note:<\/b> ধারণা করা হয়, ইলিয়াস আলীকে এখানে নিয়েই হত্যা করা হয়।","<b>Location:<\/b> RAB 7 Camp <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 11 Comilla <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 11 HQ <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 14 <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 15 HQ <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 15 Camp <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 5 HQ <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 5 Camp <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 9 <br> <b>Note:<\/b> ","<b>Location:<\/b> RAB 6 <br> <b>Note:<\/b> "],null,["DGFI HQ","CTTC","DB HQ","DB Bogura","ATU HQ","ATU","RAB HQ","RAB 1","RAB 2","RAB 4","RAB 7 HQ","RAB 7 Camp","RAB 11 Comilla","RAB 11 HQ","RAB 14","RAB 15 HQ","RAB 15 Camp","RAB 5 HQ","RAB 5 Camp","RAB 9","RAB 6"],{"interactive":false,"permanent":false,"direction":"auto","opacity":1,"offset":[0,0],"textsize":"10px","textOnly":false,"className":"","sticky":true},null]}],"setView":[[23.685,90.3563],7,[]],"limits":{"lat":[21.41595057,24.85058673],"lng":[88.56395925,92.03728579]}},"evals":[],"jsHooks":[]}</script>
-<script type="application/htmlwidget-sizing" data-for="htmlwidget-cfe34698809a11518e18">{"viewer":{"width":"100%","height":400,"padding":0,"fill":true},"browser":{"width":"100%","height":400,"padding":0,"fill":true}}</script>
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Aynaghor Locations — Secret Detention Sites in Bangladesh">
+    <meta name="twitter:description" content="Interactive map documenting 21+ secret detention and torture facilities across Bangladesh.">
+    <meta name="twitter:image" content="https://saajiidi.github.io/Aynaghor_Locations/og-image.png">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Aynaghor Locations",
+        "description": "Interactive map documenting secret detention and torture facilities in Bangladesh",
+        "url": "https://saajiidi.github.io/Aynaghor_Locations/",
+        "applicationCategory": "DataVisualization",
+        "operatingSystem": "Web Browser",
+        "about": {
+            "@type": "Thing",
+            "name": "Enforced Disappearances in Bangladesh",
+            "description": "Documentation of secret detention facilities operated by DGFI, RAB, CTTC, DB, and ATU"
+        },
+        "creator": {
+            "@type": "Person",
+            "name": "saajiidi"
+        }
+    }
+    </script>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <!-- Leaflet MarkerCluster CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-card: #1a1a2e;
+            --bg-card-hover: #222240;
+            --text-primary: #e8e8f0;
+            --text-secondary: #9898b0;
+            --text-muted: #6868808a;
+            --accent: #ef4444;
+            --accent-glow: rgba(239, 68, 68, 0.3);
+            --accent-soft: rgba(239, 68, 68, 0.1);
+            --border: rgba(255, 255, 255, 0.06);
+            --border-active: rgba(239, 68, 68, 0.4);
+            --radius: 12px;
+            --radius-sm: 8px;
+            --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans Bengali', system-ui, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            position: relative;
+            padding: 80px 24px 60px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(239, 68, 68, 0.08) 0%, var(--bg-primary) 100%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(239, 68, 68, 0.12) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 16px;
+            background: var(--accent-soft);
+            border: 1px solid var(--border-active);
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 24px;
+        }
+
+        .hero-badge .pulse {
+            width: 8px;
+            height: 8px;
+            background: var(--accent);
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.5); }
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.15;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, var(--text-primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero h1 .bengali {
+            display: block;
+            font-size: 0.55em;
+            font-weight: 500;
+            opacity: 0.7;
+            margin-top: 4px;
+            font-family: 'Noto Sans Bengali', sans-serif;
+            -webkit-text-fill-color: var(--text-secondary);
+        }
+
+        .hero-subtitle {
+            max-width: 640px;
+            margin: 16px auto 0;
+            font-size: 1.05rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ===== STATS BAR ===== */
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            padding: 0 24px 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .stat-chip {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            font-size: 0.85rem;
+            transition: var(--transition);
+        }
+
+        .stat-chip:hover {
+            border-color: var(--border-active);
+            background: var(--bg-card-hover);
+        }
+
+        .stat-chip .num {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--accent);
+        }
+
+        .stat-chip .label {
+            color: var(--text-secondary);
+        }
+
+        /* ===== MAIN LAYOUT ===== */
+        .main-container {
+            display: grid;
+            grid-template-columns: 360px 1fr;
+            gap: 0;
+            max-width: 1440px;
+            margin: 0 auto;
+            min-height: 70vh;
+            border-top: 1px solid var(--border);
+        }
+
+        /* ===== SIDEBAR ===== */
+        .sidebar {
+            background: var(--bg-secondary);
+            border-right: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            height: 70vh;
+            position: sticky;
+            top: 0;
+        }
+
+        .sidebar-header {
+            padding: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .search-box {
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 10px 14px 10px 40px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            font-family: inherit;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .search-box input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .search-box input:focus {
+            border-color: var(--border-active);
+            box-shadow: 0 0 0 3px var(--accent-soft);
+        }
+
+        .search-box svg {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            color: var(--text-muted);
+        }
+
+        .filter-row {
+            display: flex;
+            gap: 6px;
+            margin-top: 12px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 5px 12px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: transparent;
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+            font-family: inherit;
+            cursor: pointer;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--accent-soft);
+            border-color: var(--border-active);
+            color: var(--accent);
+        }
+
+        .location-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 8px;
+            scrollbar-width: thin;
+            scrollbar-color: var(--bg-card) transparent;
+        }
+
+        .location-list::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .location-list::-webkit-scrollbar-thumb {
+            background: var(--bg-card);
+            border-radius: 3px;
+        }
+
+        .location-card {
+            padding: 14px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid transparent;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-bottom: 4px;
+        }
+
+        .location-card:hover {
+            background: var(--bg-card);
+            border-color: var(--border);
+        }
+
+        .location-card.active {
+            background: var(--accent-soft);
+            border-color: var(--border-active);
+        }
+
+        .location-card .card-agency {
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 4px;
+        }
+
+        .location-card .card-name {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .location-card .card-place {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            font-family: 'Noto Sans Bengali', sans-serif;
+        }
+
+        .location-card .card-note {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-top: 6px;
+            line-height: 1.5;
+            font-family: 'Noto Sans Bengali', sans-serif;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* ===== MAP ===== */
+        .map-container {
+            position: relative;
+            height: 70vh;
+        }
+
+        #map {
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .map-overlay-label {
+            position: absolute;
+            bottom: 16px;
+            left: 16px;
+            z-index: 1000;
+            padding: 8px 14px;
+            background: rgba(10, 10, 15, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        /* Custom Leaflet marker */
+        .custom-marker {
+            position: relative;
+        }
+
+        .marker-dot {
+            width: 14px;
+            height: 14px;
+            background: var(--accent);
+            border: 2px solid rgba(239, 68, 68, 0.4);
+            border-radius: 50%;
+            box-shadow: 0 0 12px var(--accent-glow);
+            transition: transform 0.2s ease;
+        }
+
+        .marker-dot::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 28px;
+            height: 28px;
+            border: 1px solid rgba(239, 68, 68, 0.2);
+            border-radius: 50%;
+            animation: marker-ring 2.5s ease-out infinite;
+        }
+
+        @keyframes marker-ring {
+            0% { transform: translate(-50%, -50%) scale(0.5); opacity: 1; }
+            100% { transform: translate(-50%, -50%) scale(1.8); opacity: 0; }
+        }
+
+        .marker-dot.active {
+            transform: scale(1.5);
+            box-shadow: 0 0 24px var(--accent-glow);
+        }
+
+        /* Leaflet popup override */
+        .leaflet-popup-content-wrapper {
+            background: var(--bg-card) !important;
+            color: var(--text-primary) !important;
+            border-radius: var(--radius) !important;
+            border: 1px solid var(--border) !important;
+            box-shadow: var(--shadow) !important;
+            padding: 0 !important;
+        }
+
+        .leaflet-popup-content {
+            margin: 0 !important;
+            font-family: 'Inter', 'Noto Sans Bengali', sans-serif !important;
+        }
+
+        .leaflet-popup-tip {
+            background: var(--bg-card) !important;
+            border: 1px solid var(--border) !important;
+            box-shadow: none !important;
+        }
+
+        .leaflet-popup-close-button {
+            color: var(--text-secondary) !important;
+            font-size: 20px !important;
+            padding: 6px 10px !important;
+        }
+
+        .popup-content {
+            padding: 16px 20px;
+            min-width: 220px;
+        }
+
+        .popup-content .popup-agency {
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 4px;
+        }
+
+        .popup-content h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .popup-content .popup-place {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            font-family: 'Noto Sans Bengali', sans-serif;
+            margin-bottom: 8px;
+        }
+
+        .popup-content .popup-note {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            font-family: 'Noto Sans Bengali', sans-serif;
+            border-top: 1px solid var(--border);
+            padding-top: 8px;
+        }
+
+        .popup-content .popup-coords {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            margin-top: 8px;
+            font-family: monospace;
+        }
+
+        /* ===== ABOUT / CONTEXT SECTION ===== */
+        .about-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 80px 24px;
+        }
+
+        .about-section h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .about-section p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            line-height: 1.8;
+        }
+
+        .agency-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 12px;
+            margin-top: 32px;
+        }
+
+        .agency-card {
+            padding: 20px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            transition: var(--transition);
+        }
+
+        .agency-card:hover {
+            border-color: var(--border-active);
+            transform: translateY(-2px);
+        }
+
+        .agency-card .agency-name {
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+        }
+
+        .agency-card .agency-count {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .agency-card .agency-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        footer a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+
+        /* ===== MOBILE ===== */
+        .mobile-toggle {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 2000;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: none;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 4px 16px var(--accent-glow);
+            transition: var(--transition);
+        }
+
+        .mobile-toggle:hover {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 20px 40px;
+            }
+
+            .main-container {
+                grid-template-columns: 1fr;
+                min-height: auto;
+            }
+
+            .sidebar {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100vh;
+                z-index: 2000;
+                transform: translateX(-100%);
+                transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            }
+
+            .sidebar.open {
+                transform: translateX(0);
+            }
+
+            .map-container {
+                height: 60vh;
+            }
+
+            .mobile-toggle {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .stats-bar {
+                gap: 8px;
+            }
+
+            .stat-chip {
+                padding: 8px 14px;
+                font-size: 0.8rem;
+            }
+
+            .agency-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 0.6s ease forwards;
+        }
+
+        .fade-in:nth-child(2) { animation-delay: 0.1s; }
+        .fade-in:nth-child(3) { animation-delay: 0.2s; }
+        .fade-in:nth-child(4) { animation-delay: 0.3s; }
+
+        @keyframes fadeIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Leaflet dark tiles */
+        .leaflet-tile-pane {
+            filter: brightness(0.7) contrast(1.1) saturate(0.3);
+        }
+
+        .leaflet-control-zoom a {
+            background: var(--bg-card) !important;
+            color: var(--text-primary) !important;
+            border-color: var(--border) !important;
+        }
+
+        .leaflet-control-attribution {
+            background: rgba(10, 10, 15, 0.7) !important;
+            color: var(--text-muted) !important;
+            font-size: 10px !important;
+        }
+
+        .leaflet-control-attribution a {
+            color: var(--text-secondary) !important;
+        }
+
+        /* Cluster overrides */
+        .marker-cluster-small,
+        .marker-cluster-medium,
+        .marker-cluster-large {
+            background: rgba(239, 68, 68, 0.2) !important;
+        }
+
+        .marker-cluster-small div,
+        .marker-cluster-medium div,
+        .marker-cluster-large div {
+            background: var(--accent) !important;
+            color: white !important;
+            font-weight: 600 !important;
+            font-family: 'Inter', sans-serif !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <header class="hero" role="banner">
+        <div class="hero-badge fade-in">
+            <span class="pulse"></span>
+            Documenting Truth
+        </div>
+        <h1 class="fade-in">
+            Aynaghor Locations
+            <span class="bengali">আয়নাঘরের মানচিত্র</span>
+        </h1>
+        <p class="hero-subtitle fade-in">
+            An interactive map documenting secret detention and torture facilities across Bangladesh —
+            operated by DGFI, RAB, CTTC, DB, and ATU during years of enforced disappearances.
+        </p>
+    </header>
+
+    <!-- STATS -->
+    <nav class="stats-bar" aria-label="Statistics">
+        <div class="stat-chip fade-in">
+            <span class="num" id="total-count">21</span>
+            <span class="label">Locations</span>
+        </div>
+        <div class="stat-chip fade-in">
+            <span class="num" id="agency-count">5</span>
+            <span class="label">Agencies</span>
+        </div>
+        <div class="stat-chip fade-in">
+            <span class="num" id="division-count">8</span>
+            <span class="label">Divisions</span>
+        </div>
+        <div class="stat-chip fade-in">
+            <span class="num" id="noted-count">0</span>
+            <span class="label">With Notes</span>
+        </div>
+    </nav>
+
+    <!-- MAIN LAYOUT -->
+    <main class="main-container" id="map-section">
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar" role="complementary" aria-label="Location list">
+            <div class="sidebar-header">
+                <div class="search-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <input type="text" id="search-input" placeholder="Search locations..." aria-label="Search locations">
+                </div>
+                <div class="filter-row" id="filter-row">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                </div>
+            </div>
+            <div class="location-list" id="location-list" role="list">
+                <!-- Populated by JS -->
+            </div>
+        </aside>
+
+        <!-- MAP -->
+        <div class="map-container">
+            <div id="map" role="application" aria-label="Interactive map of Aynaghor locations"></div>
+            <div class="map-overlay-label">Click markers for details</div>
+        </div>
+    </main>
+
+    <!-- Mobile toggle -->
+    <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle location list">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About This Project</h2>
+        <p>
+            <strong>"Aynaghor"</strong> (আয়নাঘর, "House of Mirrors") refers to secret detention facilities across Bangladesh where
+            security forces held individuals without legal process. These sites were used for enforced disappearances,
+            interrogation, and torture — often hidden in plain sight within the compounds of law enforcement agencies.
+        </p>
+        <p>
+            This project maps known Aynaghor locations using publicly available data, aiming to create a permanent,
+            accessible record of these sites. The data is sourced from reports, survivor testimony, and investigative journalism.
+        </p>
+
+        <h2 style="margin-top: 48px; margin-bottom: 16px;">Agencies by Location Count</h2>
+        <div class="agency-grid" id="agency-grid">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            Aynaghor Locations &mdash; An open-source data visualization project.
+            <br>
+            Data from <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQyW2GaApIo_jB4Kbh5jv5aPuN-eIlb3P__-EC6bUHQvGf7siqPh04JfxfNYNFCg3VHwDUO1DSry4HT/pub?output=csv" target="_blank" rel="noopener">public Google Sheet</a>.
+            Built with Leaflet.js.
+            <br>
+            <a href="https://github.com/saajiidi/Aynaghor_Locations" target="_blank" rel="noopener">View on GitHub</a>
+        </p>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+    <script>
+    (function () {
+        'use strict';
+
+        // ===== DATA =====
+        const SHEET_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQyW2GaApIo_jB4Kbh5jv5aPuN-eIlb3P__-EC6bUHQvGf7siqPh04JfxfNYNFCg3VHwDUO1DSry4HT/pub?output=csv';
+
+        // Fallback data in case fetch fails
+        const FALLBACK_DATA = [
+            { Location: "DGFI HQ", Latitude: 23.79039289, Longitude: 90.38864229, "Place Name": "কচুক্ষেত", Note: 'কুখ্যাত "আয়নাঘর"' },
+            { Location: "CTTC", Latitude: 23.7439916, Longitude: 90.40338983, "Place Name": "মিন্টু রোড", Note: "৭ তলা সহ বিভিন্ন ফ্লোরে আয়নাঘর রয়েছে। কার্যালয়ের পাশে হওয়ার কারণে CTTC-এর নাম কম আসত, কিন্তু মূলত এরাই গুম ও ক্রসফায়ারের মাস্টারমাইন্ড।" },
+            { Location: "DB HQ", Latitude: 23.74503413, Longitude: 90.40419277, "Place Name": "মিন্টু রোড", Note: '"হারুনের ভাতের হোটেল" নামে পরিচিত।' },
+            { Location: "DB Bogura", Latitude: 24.85058673, Longitude: 89.37274276, "Place Name": "", Note: "" },
+            { Location: "ATU HQ", Latitude: 23.80357817, Longitude: 90.42188633, "Place Name": "বারিধারা", Note: "মনিরুলের হাতে গড়া। এরা ১৫/১৬ বছরের কিশোরদের ধরে এনে গুম এবং নির্যাতন করে ১৬৪ ধারায় জবানবন্দি নিত। আশ্চর্যজনকভাবে, এদের নাম কোথাও আসেনি।" },
+            { Location: "ATU", Latitude: 23.8383699, Longitude: 90.47995529, "Place Name": "পূর্বাচল", Note: "" },
+            { Location: "RAB HQ", Latitude: 23.85030944, Longitude: 90.41117217, "Place Name": "উত্তরা", Note: "এখানকার বন্দিরা বিমান উঠানামার শব্দ শুনত।" },
+            { Location: "RAB 1", Latitude: 23.8574921, Longitude: 90.40355469, "Place Name": "উত্তরা ২", Note: "পাশেই বাইতুস সালাম মাদ্রাসা।" },
+            { Location: "RAB 2", Latitude: 23.77476298, Longitude: 90.37751057, "Place Name": "বসিলা, মোহাম্মদপুর", Note: "" },
+            { Location: "RAB 4", Latitude: 23.78474774, Longitude: 90.35731115, "Place Name": "কল্যাণপুর, মিরপুর", Note: "" },
+            { Location: "RAB 7 HQ", Latitude: 22.27605147, Longitude: 91.78422688, "Place Name": "ওয়াসার গলি, চট্টগ্রাম", Note: "ধারণা করা হয়, ইলিয়াস আলীকে এখানে নিয়েই হত্যা করা হয়।" },
+            { Location: "RAB 7 Camp", Latitude: 22.37365086, Longitude: 91.84740059, "Place Name": "", Note: "" },
+            { Location: "RAB 11 Comilla", Latitude: 23.4459828, Longitude: 91.17287215, "Place Name": "", Note: "" },
+            { Location: "RAB 11 HQ", Latitude: 23.6792566, Longitude: 90.51756956, "Place Name": "নারায়ণগঞ্জ", Note: "" },
+            { Location: "RAB 14", Latitude: 24.76191896, Longitude: 90.38522303, "Place Name": "", Note: "" },
+            { Location: "RAB 15 HQ", Latitude: 21.41595057, Longitude: 92.03728579, "Place Name": "কক্সবাজার", Note: "" },
+            { Location: "RAB 15 Camp", Latitude: 21.42024537, Longitude: 92.02720068, "Place Name": "", Note: "" },
+            { Location: "RAB 5 HQ", Latitude: 24.38641597, Longitude: 88.58140241, "Place Name": "রাজশাহী", Note: "" },
+            { Location: "RAB 5 Camp", Latitude: 24.39628257, Longitude: 88.56395925, "Place Name": "", Note: "" },
+            { Location: "RAB 9", Latitude: 24.36838074, Longitude: 91.72563634, "Place Name": "", Note: "" },
+            { Location: "RAB 6", Latitude: 23.19526456, Longitude: 89.2243867, "Place Name": "যশোর", Note: "" }
+        ];
+
+        // ===== STATE =====
+        let locations = [];
+        let markers = {};
+        let activeFilter = 'all';
+        let activeCardId = null;
+        let map, clusterGroup;
+
+        // ===== HELPERS =====
+        function getAgency(name) {
+            if (name.startsWith('DGFI')) return 'DGFI';
+            if (name.startsWith('CTTC')) return 'CTTC';
+            if (name.startsWith('DB'))   return 'DB';
+            if (name.startsWith('ATU'))  return 'ATU';
+            if (name.startsWith('RAB'))  return 'RAB';
+            return 'Other';
+        }
+
+        function parseCSV(text) {
+            const lines = text.trim().split('\n');
+            const headers = lines[0].split(',').map(h => h.trim().replace(/^"|"$/g, ''));
+            return lines.slice(1).map(line => {
+                const values = [];
+                let current = '';
+                let inQuotes = false;
+                for (let i = 0; i < line.length; i++) {
+                    if (line[i] === '"') {
+                        if (inQuotes && line[i + 1] === '"') {
+                            current += '"';
+                            i++;
+                        } else {
+                            inQuotes = !inQuotes;
+                        }
+                    } else if (line[i] === ',' && !inQuotes) {
+                        values.push(current.trim());
+                        current = '';
+                    } else {
+                        current += line[i];
+                    }
+                }
+                values.push(current.trim());
+                const obj = {};
+                headers.forEach((h, idx) => obj[h] = values[idx] || '');
+                return obj;
+            }).filter(row => row.Latitude && row.Longitude);
+        }
+
+        // ===== INIT MAP =====
+        function initMap() {
+            map = L.map('map', {
+                zoomControl: true,
+                scrollWheelZoom: true,
+                attributionControl: true
+            }).setView([23.685, 90.3563], 7);
+
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 18,
+                attribution: '&copy; <a href="https://openstreetmap.org/copyright">OpenStreetMap</a>'
+            }).addTo(map);
+
+            clusterGroup = L.markerClusterGroup({
+                maxClusterRadius: 40,
+                spiderfyOnMaxZoom: true,
+                showCoverageOnHover: false,
+                zoomToBoundsOnClick: true
+            });
+            map.addLayer(clusterGroup);
+        }
+
+        // ===== RENDER =====
+        function createMarkerIcon() {
+            return L.divIcon({
+                className: 'custom-marker',
+                html: '<div class="marker-dot"></div>',
+                iconSize: [14, 14],
+                iconAnchor: [7, 7],
+                popupAnchor: [0, -10]
+            });
+        }
+
+        function renderMarkers(data) {
+            clusterGroup.clearLayers();
+            markers = {};
+
+            data.forEach((loc, i) => {
+                const lat = parseFloat(loc.Latitude);
+                const lng = parseFloat(loc.Longitude);
+                if (isNaN(lat) || isNaN(lng)) return;
+
+                const agency = getAgency(loc.Location);
+                const place = loc['Place Name'] || '';
+                const note = loc.Note || '';
+
+                const popupHTML = `
+                    <div class="popup-content">
+                        <div class="popup-agency">${agency}</div>
+                        <h3>${loc.Location}</h3>
+                        ${place ? `<div class="popup-place">${place}</div>` : ''}
+                        ${note ? `<div class="popup-note">${note}</div>` : ''}
+                        <div class="popup-coords">${lat.toFixed(6)}, ${lng.toFixed(6)}</div>
+                    </div>
+                `;
+
+                const marker = L.marker([lat, lng], { icon: createMarkerIcon() })
+                    .bindPopup(popupHTML, { maxWidth: 300 });
+
+                marker.on('click', () => highlightCard(i));
+                markers[i] = marker;
+                clusterGroup.addLayer(marker);
+            });
+        }
+
+        function renderSidebar(data) {
+            const list = document.getElementById('location-list');
+            list.innerHTML = '';
+
+            data.forEach((loc, i) => {
+                const agency = getAgency(loc.Location);
+                const place = loc['Place Name'] || '';
+                const note = loc.Note || '';
+
+                const card = document.createElement('div');
+                card.className = 'location-card';
+                card.setAttribute('role', 'listitem');
+                card.dataset.index = i;
+                card.dataset.agency = agency;
+                card.innerHTML = `
+                    <div class="card-agency">${agency}</div>
+                    <div class="card-name">${loc.Location}</div>
+                    ${place ? `<div class="card-place">${place}</div>` : ''}
+                    ${note ? `<div class="card-note">${note}</div>` : ''}
+                `;
+                card.addEventListener('click', () => flyToMarker(i));
+                list.appendChild(card);
+            });
+        }
+
+        function renderFilters(data) {
+            const row = document.getElementById('filter-row');
+            const agencies = [...new Set(data.map(d => getAgency(d.Location)))].sort();
+
+            // Keep the "All" button, add agency buttons
+            agencies.forEach(agency => {
+                const btn = document.createElement('button');
+                btn.className = 'filter-btn';
+                btn.dataset.filter = agency;
+                btn.textContent = agency;
+                row.appendChild(btn);
+            });
+
+            row.addEventListener('click', (e) => {
+                const btn = e.target.closest('.filter-btn');
+                if (!btn) return;
+                row.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeFilter = btn.dataset.filter;
+                applyFilters();
+            });
+        }
+
+        function renderAgencyGrid(data) {
+            const grid = document.getElementById('agency-grid');
+            const counts = {};
+            data.forEach(d => {
+                const a = getAgency(d.Location);
+                counts[a] = (counts[a] || 0) + 1;
+            });
+
+            const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+            grid.innerHTML = sorted.map(([name, count]) => `
+                <div class="agency-card">
+                    <div class="agency-name">${name}</div>
+                    <div class="agency-count">${count}</div>
+                    <div class="agency-label">location${count > 1 ? 's' : ''} documented</div>
+                </div>
+            `).join('');
+        }
+
+        function updateStats(data) {
+            document.getElementById('total-count').textContent = data.length;
+            const agencies = new Set(data.map(d => getAgency(d.Location)));
+            document.getElementById('agency-count').textContent = agencies.size;
+            const noted = data.filter(d => d.Note && d.Note.trim()).length;
+            document.getElementById('noted-count').textContent = noted;
+        }
+
+        // ===== INTERACTIONS =====
+        function flyToMarker(index) {
+            const marker = markers[index];
+            if (!marker) return;
+
+            // Uncluster if needed
+            clusterGroup.zoomToShowLayer(marker, () => {
+                marker.openPopup();
+            });
+
+            map.flyTo(marker.getLatLng(), 14, { duration: 1 });
+            highlightCard(index);
+
+            // Close mobile sidebar
+            document.getElementById('sidebar').classList.remove('open');
+        }
+
+        function highlightCard(index) {
+            document.querySelectorAll('.location-card').forEach(c => c.classList.remove('active'));
+            // Reset all marker dots
+            Object.values(markers).forEach(m => {
+                const el = m.getElement();
+                if (el) el.querySelector('.marker-dot')?.classList.remove('active');
+            });
+
+            const card = document.querySelector(`.location-card[data-index="${index}"]`);
+            if (card) {
+                card.classList.add('active');
+                card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+
+            const marker = markers[index];
+            if (marker) {
+                const el = marker.getElement();
+                if (el) el.querySelector('.marker-dot')?.classList.add('active');
+            }
+
+            activeCardId = index;
+        }
+
+        function applyFilters() {
+            const searchTerm = document.getElementById('search-input').value.toLowerCase();
+            const cards = document.querySelectorAll('.location-card');
+
+            clusterGroup.clearLayers();
+
+            cards.forEach(card => {
+                const idx = parseInt(card.dataset.index);
+                const loc = locations[idx];
+                const agency = getAgency(loc.Location);
+                const text = `${loc.Location} ${loc['Place Name'] || ''} ${loc.Note || ''}`.toLowerCase();
+
+                const matchFilter = activeFilter === 'all' || agency === activeFilter;
+                const matchSearch = !searchTerm || text.includes(searchTerm);
+
+                if (matchFilter && matchSearch) {
+                    card.style.display = '';
+                    if (markers[idx]) clusterGroup.addLayer(markers[idx]);
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // ===== FETCH & BOOT =====
+        async function fetchData() {
+            try {
+                const response = await fetch(SHEET_URL);
+                if (!response.ok) throw new Error('Fetch failed');
+                const text = await response.text();
+                return parseCSV(text);
+            } catch (e) {
+                console.warn('Using fallback data:', e);
+                return FALLBACK_DATA;
+            }
+        }
+
+        async function boot() {
+            initMap();
+            locations = await fetchData();
+
+            renderMarkers(locations);
+            renderSidebar(locations);
+            renderFilters(locations);
+            renderAgencyGrid(locations);
+            updateStats(locations);
+
+            // Search
+            document.getElementById('search-input').addEventListener('input', applyFilters);
+
+            // Mobile toggle
+            document.getElementById('mobile-toggle').addEventListener('click', () => {
+                document.getElementById('sidebar').classList.toggle('open');
+            });
+
+            // Close sidebar on map click (mobile)
+            map.on('click', () => {
+                document.getElementById('sidebar').classList.remove('open');
+            });
+        }
+
+        // Run
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', boot);
+        } else {
+            boot();
+        }
+    })();
+    </script>
+</body>
+</html>

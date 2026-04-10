@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saajiidi.github.io/Aynaghor_Locations/sitemap.xml
