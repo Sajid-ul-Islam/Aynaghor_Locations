@@ -1,0 +1,43 @@
+# Aynaghor Locations Configuration
+
+# Data source configuration
+data:
+  # Google Sheets CSV URL
+  sheet_url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQyW2GaApIo_jB4Kbh5jv5aPuN-eIlb3P__-EC6bUHQvGf7siqPh04JfxfNYNFCg3VHwDUO1DSry4HT/pub?output=csv"
+  
+  # Required columns in the CSV
+  required_columns:
+    - "Location"
+    - "Latitude" 
+    - "Longitude"
+    - "Note"
+
+# Map configuration
+map:
+  # Default map center (Bangladesh)
+  center:
+    latitude: 23.6850
+    longitude: 90.3563
+    zoom: 7
+  
+  # Marker styling
+  markers:
+    radius: 10
+    color: "red"
+    stroke: false
+    fillOpacity: 0.8
+  
+  # Map tiles
+  tiles:
+    provider: "OpenStreetMap"
+    attribution: "&copy; OpenStreetMap contributors"
+
+# Output configuration
+output:
+  filename: "index.html"
+  title: "Aynaghor Locations Map"
+  
+# Development settings
+development:
+  verbose: true
+  validate_data: true
